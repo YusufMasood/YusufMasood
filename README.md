@@ -56,6 +56,19 @@
 
 </div>
 
+## Certifications
+
+<a href="https://www.credly.com/badges/e75e5e95-1ed8-488a-939c-456da75d856d/public_url">
+  <img src="https://img.shields.io/badge/IBM-Cloud_Computing_Fundamentals-054ADA?style=for-the-badge&logo=ibm&logoColor=white" />
+</a>
+
+**Cloud Computing Fundamentals — IBM SkillsBuild**
+
+Issued: November 2026
+
+Cloud Computing · Virtualization · Docker · Kubernetes ·
+Microservices · DevOps · Cloud Security
+
 ## Start a conversation
 
 <p align="center">
@@ -67,5 +80,7 @@
 <a href="https://github.com/YusufMasood"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=2DD4BF" /></a>
 <a href="https://www.linkedin.com/in/yusuf-masood-4ab49a30a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mdyusufmasood7488@gmail.com"><img src="https://img.shields.io/badge/Email-2DD4BF?style=for-the-badge&logo=gmail&logoColor=0D1117" /></a>
+<a href="https://yusufmasood.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 </div>
